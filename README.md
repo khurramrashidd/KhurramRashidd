@@ -139,12 +139,15 @@
 - 🎮 **Realtime Rock-Paper-Scissors Game** (Python, OpenCV, MediaPipe)
 - 🌎 **Smart Irrigation &amp; RGB IoT Apps** (ESP32, Arduino)
 - 🌐 **MERN Stack Blog Website**
+- 🕵️ **Kuch Toh Gadbad Hai – Earth Trend Detective** (Flutter, Firebase, Python, xarray, NASA Earth data) — NASA Space Apps Challenge 2026; tests any climate trend with t-test, Mann-Kendall &amp; 95% confidence interval, 14 NASA/partner datasets, mirror-case cause test, false alarms cut from ~30% to ~9%
 
 ---
 ## 📱 Android App
 
 - 🧠 **GK APP – General Knowledge Quiz & Learning App** (Flutter, Firebase) — Topic-wise GK quizzes, interactive questions, and reel-style question browsing
 - 📥 **[Download GK APP v1.3.0 (APK)](https://github.com/khurramrashidd/GK_APP/releases/download/v1.1.0/app-release.apk)**
+- 🕵️ **Kuch Toh Gadbad Hai – Earth Trend Detective** (Flutter, Firebase) — Check whether a climate trend at any place on Earth is real, likely or not proven, using NASA satellite data
+- 📥 **[Download Kuch Toh Gadbad Hai v1.0.0 (APK)](https://github.com/khurramrashidd/kuch-toh-gadbad-hai/releases/download/v1.0.0/app-release.apk)**
 
 ---
 ## 🔗 Live Projects
@@ -173,7 +176,7 @@
 [![Sustainable Product Customization App Engine](https://img.shields.io/badge/-Sustainable_Product_Customization_App_Engine-brightgreen?style=for-the-badge&logo=streamlit&logoColor=white)](https://sustainable-customization-app-engine.streamlit.app/)
 [![Hyperspectral Image Analysis Dashboard](https://img.shields.io/badge/-Hyperspectral_Image_Analysis_Dashboard-orange?style=for-the-badge&logo=streamlit&logoColor=white)](https://hyperspectral-image-analysis-dashboard.streamlit.app/)
 [![Nexus BD](https://img.shields.io/badge/-Nexus%20BD-blue?style=for-the-badge&logo=render&logoColor=white)](https://nexus-bd.onrender.com/)
-
+[![Kuch Toh Gadbad Hai](https://img.shields.io/badge/-Kuch_Toh_Gadbad_Hai_%E2%80%93_Earth_Trend_Detective-0B2A6F?style=for-the-badge&logo=firebase&logoColor=white)](https://ktgh-nasa.web.app/)
 ---
 
 ## 📚 Research Work
