@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-Stack+%2B+AI%2FML+Developer;Google+Student+Ambassador+%7C+GDG+On-Campus+Lead;Data+Analyst+%7C+Cloud+%26+IoT+%7C+Cybersecurity;Building+impactful+tech+for+the+SDGs" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-Stack+%2B+AI%2FML+Developer;Flutter+%26+Firebase+Cross-Platform+Apps;Google+Student+Ambassador+%7C+Ex-GDG+On-Campus+Lead;Data+Analyst+%7C+Cloud+%26+IoT+%7C+Cybersecurity;Building+impactful+tech+for+the+SDGs" alt="Typing SVG" />
   </a>
 </p>
 
@@ -10,7 +10,7 @@
   <b>
     🎓 B.Tech CSE @ Amity University, Mumbai &nbsp;|&nbsp;
     🚀 Founder &amp; CEO @ <a href="https://ibtidaatech.com/" target="_blank">Ibtidaa Tech</a> <br/>
-    Full-Stack &amp; AI/ML &nbsp;•&nbsp; Data Analyst &nbsp;•&nbsp; Researcher &nbsp;•&nbsp; Cloud Engineer &nbsp;•&nbsp; Cybersecurity, IoT &amp; SDG-Focused Developer
+    Full-Stack &amp; AI/ML &nbsp;•&nbsp; Flutter &amp; Firebase &nbsp;•&nbsp; Data Analyst &nbsp;•&nbsp; Researcher &nbsp;•&nbsp; Cloud Engineer &nbsp;•&nbsp; Cybersecurity, IoT &amp; SDG-Focused Developer
   </b>
 </p>
 
@@ -29,16 +29,39 @@
 
 ## 🚀 About Me
 
-- 🎓 B.Tech Computer Science &amp; Engineering @ **Amity University, Mumbai** (2023–2027) · *Minor: Economics*
-- 💼 **Business Development Intern @ Multidimensions Mechatronics** (Jun 2026 – Aug 2026) — CRM, market-data &amp; sector analysis for humanoid robotics and aerospace &amp; defence
-- 🌐 **Google Student Ambassador** (2025–Present)
-- 🌐 **On-Campus Lead, Google Developer Groups (GDG)** (2024–25)
-- 🏗️ **110+ projects** across AI/ML, cybersecurity, IoT, and full-stack web apps
-- 🧩 **800+ DSA problems** solved · completed the GeeksforGeeks *160 Days of DSA* challenge
-- 🌍 Actively building web apps for the **UN Sustainable Development Goals (SDG 1–4)**
+- 🎓 B.Tech Computer Science &amp; Engineering @ **Amity University, Mumbai** (2023–2027) · *Minor: Economics* · **CGPA 9.10/10**
+- 💼 **Business Development Intern @ Multidimensions Mechatronics** (Jun 2026 – Aug 2026) — market intelligence for humanoid robotics and aerospace &amp; defence
+- 📝 **Research Intern @ Journal of AI &amp; Knowledge Engineering (JAIKE), USA** (Mar 2025 – Present)
+- 🌐 **Google Student Ambassador** (2025–Present) — Gemini adoption on campus, 700+ students reached
+- 🌐 **On-Campus Lead, Google Developer Groups (GDG)** (2024–25) — 1,000+ learners, 43 technical events
+- 🏆 **2× Best Paper Award** at international conferences
+- 🏗️ **110+ projects** across AI/ML, cybersecurity, IoT, Flutter apps and full-stack web apps
+- 🧩 **800+ DSA problems** solved · **LeetCode 1600+ rating** · completed the GeeksforGeeks *160 Days of DSA* challenge
+- 🌍 Building tools for the **UN Sustainable Development Goals** — now covering **all 17 SDGs** in one app
 - 🗣️ Languages: English (professional), Hindi &amp; Urdu (native), **German (A2)**
 
-**Past internships:** VitalSkill × Techkriti IIT Kanpur (Data Science – Hyperspectral Imaging) · International Journal of AI &amp; Knowledge Engineering, USA (Research Intern) · Muskurahat Foundation (Crowdfunding) · InnoByte Services (Data Analyst) · StaxTech (Full-Stack)
+---
+
+## 💼 Experience
+
+**Multidimensions Mechatronics** — *Business Development Intern* · Navi Mumbai · Jun 2026 – Aug 2026
+- Built a **Flask market-intelligence dashboard** (full CRUD, Gemini-powered analysis on every view, in-browser Excel/Word rendering, light/dark theme), deployed on Render for the BD team
+- Screened **175+ aerospace &amp; defence companies** into 26 targets, mapped **136 manufacturing plants** against official annual reports, and compiled a **46-organisation humanoid-robotics database**
+- Competitor and decision-maker analysis that turned raw market data into target-account intelligence and **opened an active sales lead**
+
+**Journal of AI &amp; Knowledge Engineering (JAIKE)** — *Research Intern* · Remote, USA · Mar 2025 – Present
+- Editorial and research support: competing-journal analysis, structuring technical content and manuscripts for publication
+
+**InnoByte Services** — *Data Analyst Intern* · Jun 2025 – Jul 2025
+- Processed **128k+ sales records** with Pandas/NumPy pipelines and shipped Streamlit dashboards with AI-generated business insights
+
+**StaxTech** — *Full-Stack Developer* · May 2025 – Jun 2025
+- Built a **MERN blog platform** with JWT auth and REST APIs for 500+ test users; cut page load time by **35%** through profiling and Core Web Vitals work
+
+**VitalSkill × Techkriti IIT Kanpur** — *Data Science &amp; Analytics Intern* · Dec 2024 – Jan 2025
+- Pixel-level land-cover classification with PCA + ML models — **69% accuracy on Indian Pines** hyperspectral data
+
+**Muskurahat Foundation** — *Crowdfunding Intern*
 
 ---
 
@@ -51,43 +74,54 @@
 <img src="https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white" />
 <img src="https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white" />
 <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/-Dart-0175C2?logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/-Kotlin-7F52FF?logo=kotlin&logoColor=white" />
 <img src="https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white" />
 <img src="https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white" />
 </p>
 
-**Frontend &amp; Backend**
+**Mobile, Frontend &amp; Backend**
 <p>
+<img src="https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white" />
 <img src="https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black" />
 <img src="https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white" />
 <img src="https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/-GraphQL-E10098?logo=graphql&logoColor=white" />
 <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white" />
 </p>
 
-**ML / Data**
+**ML / Data / AI**
 <p>
 <img src="https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikit-learn&logoColor=white" />
 <img src="https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white" />
 <img src="https://img.shields.io/badge/-OpenCV-5C3EE8?logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/-YOLO-00FFFF?logo=yolo&logoColor=black" />
 <img src="https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/-Gemini_API-8E75B2?logo=googlegemini&logoColor=white" />
 </p>
 
 **Databases, Cloud &amp; Tools**
 <p>
 <img src="https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black" />
 <img src="https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white" />
 <img src="https://img.shields.io/badge/-GCP-4285F4?logo=googlecloud&logoColor=white" />
 <img src="https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/-GitHub_Actions-2088FF?logo=githubactions&logoColor=white" />
 <img src="https://img.shields.io/badge/-IoT-00b894" />
 <img src="https://img.shields.io/badge/-Cybersecurity-2c3e50" />
 </p>
+
+**Core CS:** Data Structures &amp; Algorithms · Operating Systems · DBMS · Computer Networks · System Design · Distributed Systems · Concurrency &amp; Multi-threading · CI/CD &amp; Testing
 
 ---
 
@@ -118,7 +152,7 @@
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/khurramrashidd/" target="_blank"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://leetcode.com/u/khurramrashidd/" target="_blank"><img src="https://img.shields.io/badge/-LeetCode_1600%2B_Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <img src="https://img.shields.io/badge/-GeeksforGeeks_160_Days_DSA-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
   <img src="https://img.shields.io/badge/-800%2B_Problems_Solved-1F6FEB?style=for-the-badge" />
 </p>
@@ -127,27 +161,38 @@
 
 ## 🏗️ Notable Projects
 
-- 🗳️ **BharatVotes – Blockchain &amp; Biometric Voting System** (Python, Flask, SQLAlchemy) — SHA-256 chained ledger, chain-integrity verification API, face-recognition auth, multi-role dashboards
-- 🎓 **EduChampion – Responsible AI Credential Analytics Framework** (Python, ML, LSTM, LIME, CodeCarbon, Streamlit)
-- ☄️ **ImpactX – Planetary Defense Simulation** (Flask microservices, NASA NEO data, Monte Carlo, ~1.5s latency)
-- ☀️ **EcoVision – Solar Placement Optimization** (Computer Vision, YOLO, Geospatial ML, 85% precision)
-- 🛰️ **Hyperspectral Image Classification Dashboard** (PCA, KNN, SVM, Remote Sensing — 69% on Indian Pines)
-- 🔐 **OSBV – Omni-Signal Behavioral Vault** (React, Flask, Gemini — zero-trust vault, keystroke biometrics)
-- 🤖 **Multi-Agent Cryptographic Key Generator** (FastAPI, React — entropy analysis &amp; randomness validation)
-- 📊 **Amazon Sales Analytics Platform** (Python, Pandas, Streamlit, Data Visualization)
-- 🌐 **AI-Based Sustainable Product Recommender** (Flask, Streamlit, ML)
-- 🎮 **Realtime Rock-Paper-Scissors Game** (Python, OpenCV, MediaPipe)
-- 🌎 **Smart Irrigation &amp; RGB IoT Apps** (ESP32, Arduino)
-- 🌐 **MERN Stack Blog Website**
+**📱 Flutter &amp; Firebase**
+- 🧠 **MohtarmaKnows: Scroll &amp; Learn – Cross-Platform Learning Platform** (Flutter, Firebase, Firestore, Isar, Gemini API) — offline-first sync engine with domain-versioned incremental updates, serverless real-time 1v1 multiplayer via Firestore-transaction matchmaking, one codebase for mobile + web, Firebase App Check, 28-screen admin CMS with Gemini explanations and a four-stage duplicate detector — all on Firebase's free tier
+- 📅 **DailyHub – Cross-Platform Life Management Platform** (Flutter, Dart, Firebase Realtime Database) — 50K lines, 38 modules, 31 real-time collections; role-based mentor/student sharing via security rules, dependency-free solar-position engine for prayer times (four madhabs), animated journey map on OpenStreetMap, version-gated mandatory updates, 2,000+ localized keys
+- 🌍 **SDG App – 17-Goal Civic Toolkit for Rural India** (Flutter, Firebase, Open-Meteo, Python) — five Flask apps merged into one Flutter codebase with **282 tools** across all 17 SDGs (eligibility checkers, benefit/loan calculators, legal-letter generators, emergency guides); English/Hindi content behind a 14-language UI, privacy-by-design, Python code-generation pipeline + custom static validator over 190+ Dart files
+- 🚌 **Gaadi Kab? – Crowdsourced Transit Timetable for Rural India** (Flutter, Firebase Auth, Firestore, Crashlytics) — drivers of private buses, jeeps, autos and e-rickshaws publish routes, timings and fares; ordered stop-pair index for one-query direction-aware search, 7,400-place gazetteer typeahead, live status and fare aggregation, 480-line rule set, DPDP-compliant deletion — 9,000 lines of Dart, 120+ unit tests, offline-first
 - 🕵️ **Kuch Toh Gadbad Hai – Earth Trend Detective** (Flutter, Firebase, Python, xarray, NASA Earth data) — NASA Space Apps Challenge 2026; tests any climate trend with t-test, Mann-Kendall &amp; 95% confidence interval, 14 NASA/partner datasets, mirror-case cause test, false alarms cut from ~30% to ~9%
 
----
-## 📱 Android App
+**🔐 Security, Systems &amp; AI**
+- 🗳️ **BharatVotes – Blockchain &amp; Biometric Voting System** (Python, Flask, SQLAlchemy) — SHA-256 chained ledger, chain-integrity verification API, face-recognition auth, four-role election system (voter, candidate, booth officer, ECI) with live tallying
+- 🔐 **OSBV – Omni-Signal Behavioral Vault** (React, Flask, Gemini) — zero-trust vault with keystroke-dynamics biometrics and fiduciary-based document recovery; live on Vercel
+- 🤖 **Multi-Agent Cryptographic Key Generator** (FastAPI, React) — AI-agent framework with entropy analysis &amp; statistical randomness validation
+- ☄️ **ImpactX – Planetary Defense Simulation** (Flask microservices, NumPy, NASA NEO data) — parallel Monte Carlo asteroid-risk simulations, ~1.5s end-to-end latency
+- ☀️ **EcoVision – Solar Placement Optimization** (YOLO, Geospatial ML) — rooftop analysis with 85% precision, quantized for low-latency inference; live on Render
+- 🎓 **EduChampion – Responsible AI Credential Analytics Framework** (Python, ML, LSTM, LIME, CodeCarbon, Streamlit)
 
-- 🧠 **GK APP – General Knowledge Quiz & Learning App** (Flutter, Firebase) — Topic-wise GK quizzes, interactive questions, and reel-style question browsing
+**📊 Data, Web &amp; IoT**
+- 📈 **Market-Intelligence Dashboard** (Flask, Gemini, Render) — built for the BD team at Multidimensions Mechatronics
+- 🛰️ **Hyperspectral Image Classification Dashboard** (PCA, KNN, SVM, Remote Sensing — 69% on Indian Pines)
+- 📊 **Amazon Sales Analytics Platform** (Python, Pandas, Streamlit — 128k+ records)
+- 🌐 **AI-Based Sustainable Product Recommender** (Flask, Streamlit, ML)
+- 🌐 **MERN Stack Blog Website** (JWT auth, REST APIs, 35% faster page loads)
+- 🎮 **Realtime Rock-Paper-Scissors Game** (Python, OpenCV, MediaPipe)
+- 🌎 **Smart Irrigation &amp; RGB IoT Apps** (ESP32, Arduino)
+
+---
+## 📱 Android Apps
+
+- 🧠 **MohtarmaKnows (formerly GK APP) – Scroll &amp; Learn** (Flutter, Firebase) — Topic-wise GK quizzes, reel-style question browsing and 1v1 multiplayer · *Google Play release coming soon*
 - 📥 **[Download GK APP v1.3.0 (APK)](https://github.com/khurramrashidd/GK_APP/releases/download/v1.1.0/app-release.apk)**
 - 🕵️ **Kuch Toh Gadbad Hai – Earth Trend Detective** (Flutter, Firebase) — Check whether a climate trend at any place on Earth is real, likely or not proven, using NASA satellite data
 - 📥 **[Download Kuch Toh Gadbad Hai v1.0.0 (APK)](https://github.com/khurramrashidd/kuch-toh-gadbad-hai/releases/download/v1.0.0/app-release.apk)**
+- 📅 **DailyHub** (Flutter, Firebase) — All-in-one life manager · *Play Store release coming soon*
 
 ---
 ## 🔗 Live Projects
@@ -177,6 +222,7 @@
 [![Hyperspectral Image Analysis Dashboard](https://img.shields.io/badge/-Hyperspectral_Image_Analysis_Dashboard-orange?style=for-the-badge&logo=streamlit&logoColor=white)](https://hyperspectral-image-analysis-dashboard.streamlit.app/)
 [![Nexus BD](https://img.shields.io/badge/-Nexus%20BD-blue?style=for-the-badge&logo=render&logoColor=white)](https://nexus-bd.onrender.com/)
 [![Kuch Toh Gadbad Hai](https://img.shields.io/badge/-Kuch_Toh_Gadbad_Hai_%E2%80%93_Earth_Trend_Detective-0B2A6F?style=for-the-badge&logo=firebase&logoColor=white)](https://ktgh-nasa.web.app/)
+
 ---
 
 ## 📚 Research Work
@@ -190,17 +236,25 @@
 - 🗞️ *Natural Language Processing (NLP) for Combating Misinformation in Digital Media*
 - 🎨 *Ghibli Art in the Age of AI: A New Paradigm in Animation and Digital Imagery*
 - ⚡ *Energy Debt of Artificial Intelligence: Measuring and Mitigating the Hidden Carbon Footprint of Large-Scale AI Models*
-- 🔋 *Energy-Aware Deep Learning: Pathways to Sustainable AGI by 2030* — 🏆 **Best Paper Award**
+- 🔋 *Energy-Aware Deep Learning: Pathways to Sustainable AGI by 2030* — 🏆 **Best Paper Award** (International Conference)
 - 🧩 *Error-Correcting Codes in 5G/6G-Enabled AI: Ensuring Reliable and Sustainable Communication for Smart Societies*
-- 🌍 *AI for Earth 5.0: Deep Learning Frameworks Shaping Sustainable Societal Futures* — 🏆 **Best Paper Award**
+- 🌍 *AI for Earth 5.0: Deep Learning Frameworks Shaping Sustainable Societal Futures* — 🏆 **Best Paper Award** (International Conference)
 - 🌿 *Sustainability-as-a-Service: A New Paradigm for Green Entrepreneurship*
+
+---
+
+## 🧭 Leadership
+
+- 🌐 **Google Student Ambassador** (2025–Present) — led Google Gemini adoption on campus through AI workshops, technical sessions and community initiatives, reaching **700+ students**
+- 🌐 **GDG On-Campus Lead, Amity University Mumbai** (2024–25) — managed **1,000+ learners** and organized **43 technical events** across AI/ML, cybersecurity and web tracks
+- 🏆 **Student Coordinator, Nirman Hackathon** (2025–26) — organized two on-campus editions, mentoring **200+ students** on full-stack development and system design
 
 ---
 
 ## 💡 Hackathons &amp; Ideathons
 
 **Organized**
-- 🏆 **Nirman Hackathon** — Student Coordinator (two on-campus editions)
+- 🏆 **Nirman Hackathon** — Student Coordinator (two on-campus editions, 200+ students mentored)
 - 🤝 **National Level Hackathon (Prabal) with GDG on Campus, Sanjay Ghodawat University** — as GDG On-Campus Lead
 
 **Participated**
