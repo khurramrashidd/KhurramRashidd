@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-Stack+%2B+AI%2FML+Developer;Flutter+%26+Firebase+Cross-Platform+Apps;Google+Student+Ambassador+%7C+Ex-GDG+On-Campus+Lead;Data+Analyst+%7C+Cloud+%26+IoT+%7C+Cybersecurity;Building+impactful+tech+for+the+SDGs" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-Stack+%2B+AI%2FML+Developer;Flutter+%26+Firebase+Cross-Platform+Apps;Ex-Google+Student+Ambassador+%7C+Ex-GDG+On-Campus+Lead;Data+Analyst+%7C+Cloud+%26+IoT+%7C+Cybersecurity;Building+impactful+tech+for+the+SDGs" alt="Typing SVG" />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://khurramrashid-portfolio.web.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://khurram.ibtidaatech.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/khurramrashidd/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:khurramrashid0786@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://github.com/khurramrashidd" target="_blank"><img src="https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -32,7 +32,7 @@
 - 🎓 B.Tech Computer Science &amp; Engineering @ **Amity University, Mumbai** (2023–2027) · *Minor: Economics* · **CGPA 9.10/10**
 - 💼 **Business Development Intern @ Multidimensions Mechatronics** (Jun 2026 – Aug 2026) — market intelligence for humanoid robotics and aerospace &amp; defence
 - 📝 **Research Intern @ Journal of AI &amp; Knowledge Engineering (JAIKE), USA** (Mar 2025 – Present)
-- 🌐 **Google Student Ambassador** (2025–Present) — Gemini adoption on campus, 700+ students reached
+- 🌐 **Google Student Ambassador** (Aug 2025 – Jul 2026) — Gemini adoption on campus, 700+ students reached
 - 🌐 **On-Campus Lead, Google Developer Groups (GDG)** (2024–25) — 1,000+ learners, 43 technical events
 - 🏆 **2× Best Paper Award** at international conferences
 - 🏗️ **110+ projects** across AI/ML, cybersecurity, IoT, Flutter apps and full-stack web apps
@@ -163,33 +163,32 @@
 
 **📱 Flutter &amp; Firebase**
 - 🧠 **MohtarmaKnows: Scroll &amp; Learn – Cross-Platform Learning Platform** (Flutter, Firebase, Firestore, Isar, Gemini API) — offline-first sync engine with domain-versioned incremental updates, serverless real-time 1v1 multiplayer via Firestore-transaction matchmaking, one codebase for mobile + web, Firebase App Check, 28-screen admin CMS with Gemini explanations and a four-stage duplicate detector — all on Firebase's free tier
-- 📅 **DailyHub – Cross-Platform Life Management Platform** (Flutter, Dart, Firebase Realtime Database) — 50K lines, 38 modules, 31 real-time collections; role-based mentor/student sharing via security rules, dependency-free solar-position engine for prayer times (four madhabs), animated journey map on OpenStreetMap, version-gated mandatory updates, 2,000+ localized keys
-- 🌍 **SDG App – 17-Goal Civic Toolkit for Rural India** (Flutter, Firebase, Open-Meteo, Python) — five Flask apps merged into one Flutter codebase with **282 tools** across all 17 SDGs (eligibility checkers, benefit/loan calculators, legal-letter generators, emergency guides); English/Hindi content behind a 14-language UI, privacy-by-design, Python code-generation pipeline + custom static validator over 190+ Dart files
-- 🚌 **Gaadi Kab? – Crowdsourced Transit Timetable for Rural India** (Flutter, Firebase Auth, Firestore, Crashlytics) — drivers of private buses, jeeps, autos and e-rickshaws publish routes, timings and fares; ordered stop-pair index for one-query direction-aware search, 7,400-place gazetteer typeahead, live status and fare aggregation, 480-line rule set, DPDP-compliant deletion — 9,000 lines of Dart, 120+ unit tests, offline-first
-- 🕵️ **Kuch Toh Gadbad Hai – Earth Trend Detective** (Flutter, Firebase, Python, xarray, NASA Earth data) — NASA Space Apps Challenge 2026; tests any climate trend with t-test, Mann-Kendall &amp; 95% confidence interval, 14 NASA/partner datasets, mirror-case cause test, false alarms cut from ~30% to ~9%
+- 📅 **[DailyHub – Cross-Platform Life Management Platform](https://github.com/Ibtidaa-Tech/DailyHub)** (Flutter, Dart, Firebase Realtime Database) — 50K lines, 38 modules, 31 real-time collections; role-based mentor/student sharing via security rules, dependency-free solar-position engine for prayer times (four madhabs), animated journey map on OpenStreetMap, version-gated mandatory updates, 2,000+ localized keys
+- 🌍 **[SDG App – 17-Goal Civic Toolkit for Rural India](https://github.com/khurramrashidd/SDGs)** (Flutter, Firebase, Open-Meteo, Python) — five Flask apps merged into one Flutter codebase with **282 tools** across all 17 SDGs (eligibility checkers, benefit/loan calculators, legal-letter generators, emergency guides); English/Hindi content behind a 14-language UI, privacy-by-design, Python code-generation pipeline + custom static validator over 190+ Dart files
+- 🚌 **Gaadi Kab? – Crowdsourced Transit Timetable for Rural India** (Flutter, Firebase Auth, Firestore, Crashlytics) · *coming soon* — drivers of private buses, jeeps, autos and e-rickshaws publish routes, timings and fares; ordered stop-pair index for one-query direction-aware search, 7,400-place gazetteer typeahead, live status and fare aggregation, 480-line rule set, DPDP-compliant deletion — 9,000 lines of Dart, 120+ unit tests, offline-first
+- 🕵️ **[Kuch Toh Gadbad Hai – Earth Trend Detective](https://github.com/khurramrashidd/kuch-toh-gadbad-hai)** (Flutter, Firebase, Python, xarray, NASA Earth data) — NASA Space Apps Challenge 2026; tests any climate trend with t-test, Mann-Kendall &amp; 95% confidence interval, 14 NASA/partner datasets, mirror-case cause test, false alarms cut from ~30% to ~9%
 
 **🔐 Security, Systems &amp; AI**
-- 🗳️ **BharatVotes – Blockchain &amp; Biometric Voting System** (Python, Flask, SQLAlchemy) — SHA-256 chained ledger, chain-integrity verification API, face-recognition auth, four-role election system (voter, candidate, booth officer, ECI) with live tallying
-- 🔐 **OSBV – Omni-Signal Behavioral Vault** (React, Flask, Gemini) — zero-trust vault with keystroke-dynamics biometrics and fiduciary-based document recovery; live on Vercel
-- 🤖 **Multi-Agent Cryptographic Key Generator** (FastAPI, React) — AI-agent framework with entropy analysis &amp; statistical randomness validation
-- ☄️ **ImpactX – Planetary Defense Simulation** (Flask microservices, NumPy, NASA NEO data) — parallel Monte Carlo asteroid-risk simulations, ~1.5s end-to-end latency
-- ☀️ **EcoVision – Solar Placement Optimization** (YOLO, Geospatial ML) — rooftop analysis with 85% precision, quantized for low-latency inference; live on Render
-- 🎓 **EduChampion – Responsible AI Credential Analytics Framework** (Python, ML, LSTM, LIME, CodeCarbon, Streamlit)
+- 🗳️ **[BharatVotes – Blockchain &amp; Biometric Voting System](https://github.com/khurramrashidd/BharatVotes)** (Python, Flask, SQLAlchemy) — SHA-256 chained ledger, chain-integrity verification API, face-recognition auth, four-role election system (voter, candidate, booth officer, ECI) with live tallying
+- 🔐 **[OSBV – Omni-Signal Behavioral Vault](https://github.com/khurramrashidd/OSBV)** (React, Flask, Gemini) — zero-trust vault with keystroke-dynamics biometrics and fiduciary-based document recovery; live on Vercel
+- 🤖 **[Multi-Agent Cryptographic Key Generator](https://github.com/khurramrashidd/Multi-Agent-Cryptographic-Key-Generator)** (FastAPI, React) — AI-agent framework with entropy analysis &amp; statistical randomness validation
+- ☄️ **[ImpactX – Planetary Defense Simulation](https://github.com/khurramrashidd/ImpactX)** (Flask microservices, NumPy, NASA NEO data) — parallel Monte Carlo asteroid-risk simulations, ~1.5s end-to-end latency
+- ☀️ **[EcoVision – Solar Placement Optimization](https://github.com/khurramrashidd/EcoVisionSolarPlacement)** (YOLO, Geospatial ML) — rooftop analysis with 85% precision, quantized for low-latency inference; live on Render
+- 🎓 **[EduChampion – Responsible AI Credential Analytics Framework](https://github.com/khurramrashidd/EduChamp)** (Python, ML, LSTM, LIME, CodeCarbon, Streamlit)
 
 **📊 Data, Web &amp; IoT**
 - 📈 **Market-Intelligence Dashboard** (Flask, Gemini, Render) — built for the BD team at Multidimensions Mechatronics
 - 🛰️ **Hyperspectral Image Classification Dashboard** (PCA, KNN, SVM, Remote Sensing — 69% on Indian Pines)
-- 📊 **Amazon Sales Analytics Platform** (Python, Pandas, Streamlit — 128k+ records)
-- 🌐 **AI-Based Sustainable Product Recommender** (Flask, Streamlit, ML)
+- 📊 **[Amazon Sales Analytics Platform](https://github.com/khurramrashidd/amazon_sales_innobytes)** (Python, Pandas, Streamlit — 128k+ records)
+- 🌐 **[AI-Based Sustainable Product Recommender](https://github.com/khurramrashidd/SabzScore)** (Flask, Streamlit, ML)
 - 🌐 **MERN Stack Blog Website** (JWT auth, REST APIs, 35% faster page loads)
-- 🎮 **Realtime Rock-Paper-Scissors Game** (Python, OpenCV, MediaPipe)
+- 🎮 **[Realtime Rock-Paper-Scissors Game](https://github.com/khurramrashidd/RealTime_Rock_Paper_Scissor_Game)** (Python, OpenCV, MediaPipe)
 - 🌎 **Smart Irrigation &amp; RGB IoT Apps** (ESP32, Arduino)
 
 ---
 ## 📱 Android Apps
 
 - 🧠 **MohtarmaKnows (formerly GK APP) – Scroll &amp; Learn** (Flutter, Firebase) — Topic-wise GK quizzes, reel-style question browsing and 1v1 multiplayer · *Google Play release coming soon*
-- 📥 **[Download GK APP v1.3.0 (APK)](https://github.com/khurramrashidd/GK_APP/releases/download/v1.1.0/app-release.apk)**
 - 🕵️ **Kuch Toh Gadbad Hai – Earth Trend Detective** (Flutter, Firebase) — Check whether a climate trend at any place on Earth is real, likely or not proven, using NASA satellite data
 - 📥 **[Download Kuch Toh Gadbad Hai v1.0.0 (APK)](https://github.com/khurramrashidd/kuch-toh-gadbad-hai/releases/download/v1.0.0/app-release.apk)**
 - 📅 **DailyHub** (Flutter, Firebase) — All-in-one life manager · *Play Store release coming soon*
@@ -245,7 +244,7 @@
 
 ## 🧭 Leadership
 
-- 🌐 **Google Student Ambassador** (2025–Present) — led Google Gemini adoption on campus through AI workshops, technical sessions and community initiatives, reaching **700+ students**
+- 🌐 **Google Student Ambassador** (Aug 2025 – Jul 2026) — led Google Gemini adoption on campus through AI workshops, technical sessions and community initiatives, reaching **700+ students**
 - 🌐 **GDG On-Campus Lead, Amity University Mumbai** (2024–25) — managed **1,000+ learners** and organized **43 technical events** across AI/ML, cybersecurity and web tracks
 - 🏆 **Student Coordinator, Nirman Hackathon** (2025–26) — organized two on-campus editions, mentoring **200+ students** on full-stack development and system design
 
@@ -274,7 +273,7 @@
 - [IIT Bombay – AI/ML Workshop](https://drive.google.com/file/d/1Mvkj4gXx47t9mLGgC6BmTQUedI0E6fRO/view?usp=drive_link)
 - [IIT Delhi – Generative AI Workshop](https://drive.google.com/file/d/1Myy5I1hE0CSYeE_Zf7zylSZxaPjSVTIY/view?usp=drive_link)
 - [IIT Madras – Deep Learning &amp; ML](https://drive.google.com/file/d/1eyW3fDdLwjDayZcAaIhlGfTFlkUZhOUw/view?usp=drive_link)
-- [IISc Bengaluru – Cybersecurity Workshop](#) <!-- TODO: add Google Drive link -->
+- IISc Bengaluru – Cybersecurity Workshop
 - [IIT Hyderabad – Web Development Bootcamp](https://drive.google.com/file/d/1m79FDspsWC9Xnh0iTAslyKrqcOIhn744/view?usp=drive_link)
 - [IIT Goa – Cancer Biology](https://drive.google.com/file/d/1iw2q_-w4gjGM4IwBspoXNGlI86BdTkfu/view?usp=drive_link)
 - [IIT Roorkee – AI &amp; Data Science](https://drive.google.com/file/d/1sekhYiLMV9GnHOj5d06xBU0pYASVfVhk/view?usp=drive_link)
@@ -288,7 +287,7 @@
   <a href="https://www.linkedin.com/in/khurramrashidd/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:khurramrashid0786@gmail.com"><img src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/khurramrashidd" target="_blank"><img src="https://img.shields.io/badge/-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://khurramrashid-portfolio.web.app/" target="_blank"><img src="https://img.shields.io/badge/-Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://khurram.ibtidaatech.com/" target="_blank"><img src="https://img.shields.io/badge/-Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://twitter.com/khurramrashidd" target="_blank"><img src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://instagram.com/khurramrashidd" target="_blank"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://medium.com/@khurramrashid" target="_blank"><img src="https://img.shields.io/badge/-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
