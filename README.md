@@ -178,7 +178,7 @@
 
 **📊 Data, Web &amp; IoT**
 - 📈 **Market-Intelligence Dashboard** (Flask, Gemini, Render) — built for the BD team at Multidimensions Mechatronics
-- 🛰️ **Hyperspectral Image Classification Dashboard** (PCA, KNN, SVM, Remote Sensing — 69% on Indian Pines)
+- 🛰️ **[AgriSpectra – Hyperspectral Crop &amp; Land-Cover Intelligence](https://github.com/khurramrashidd/AgriSpectra)** (Streamlit, PCA, KNN, SVM, Remote Sensing) — next version of my Hyperspectral Image Classification Dashboard (69% on Indian Pines) · [Live app](https://agrispectra.streamlit.app/)
 - 📊 **[Amazon Sales Analytics Platform](https://github.com/khurramrashidd/amazon_sales_innobytes)** (Python, Pandas, Streamlit — 128k+ records)
 - 🌐 **[AI-Based Sustainable Product Recommender](https://github.com/khurramrashidd/SabzScore)** (Flask, Streamlit, ML)
 - 🌐 **MERN Stack Blog Website** (JWT auth, REST APIs, 35% faster page loads)
@@ -218,7 +218,7 @@
 [![Omni Signal Behavioral Vault](https://img.shields.io/badge/-Omni_Signal_Behavioral_Vault-red?style=for-the-badge&logo=render&logoColor=white)](https://osbv-frontend-umber.vercel.app/)
 [![Multi-Agent Cryptographic Key Generator](https://img.shields.io/badge/-Multi--Agent_Cryptographic_Key_Generator-purple?style=for-the-badge&logo=firebase&logoColor=white)](https://cryptominiproject.web.app/)
 [![Sustainable Product Customization App Engine](https://img.shields.io/badge/-Sustainable_Product_Customization_App_Engine-brightgreen?style=for-the-badge&logo=streamlit&logoColor=white)](https://sustainable-customization-app-engine.streamlit.app/)
-[![Hyperspectral Image Analysis Dashboard](https://img.shields.io/badge/-Hyperspectral_Image_Analysis_Dashboard-orange?style=for-the-badge&logo=streamlit&logoColor=white)](https://hyperspectral-image-analysis-dashboard.streamlit.app/)
+[![AgriSpectra Hyperspectral Dashboard](https://img.shields.io/badge/-AgriSpectra_Hyperspectral_Dashboard-orange?style=for-the-badge&logo=streamlit&logoColor=white)](https://agrispectra.streamlit.app/)
 [![Nexus BD](https://img.shields.io/badge/-Nexus%20BD-blue?style=for-the-badge&logo=render&logoColor=white)](https://nexus-bd.onrender.com/)
 [![Kuch Toh Gadbad Hai](https://img.shields.io/badge/-Kuch_Toh_Gadbad_Hai_%E2%80%93_Earth_Trend_Detective-0B2A6F?style=for-the-badge&logo=firebase&logoColor=white)](https://ktgh-nasa.web.app/)
 
